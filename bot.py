@@ -298,7 +298,7 @@ async def manzil_oldi(message: Message, state: FSMContext):
                              reply_markup=MENYU)
         return
     raqam, jami = natija
-    await message.answer(f"✅ Buyurtma №{raqam} qabul qilindi!\nJami: {som(jami)}",
+    await message.answer(f"✅ Buyurtma №{raqam} qabul qilindi! Rahmat!\nJami: {som(jami)}",
                          reply_markup=MENYU)
 
 
